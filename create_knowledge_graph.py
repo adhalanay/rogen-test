@@ -10,7 +10,7 @@ from template_package.adapters.example_adapter import (
 # Instantiate the BioCypher interface
 # You can use `config/biocypher_config.yaml` to configure the framework or
 # supply settings via parameters below
-bc = BioCypher()
+bc = BioCypher(dbms="postgresql",offline=True)
 
 # Download and cache resources (change the directory in the options if needed)
 urls = "https://file-examples.com/wp-content/storage/2017/02/file_example_CSV_5000.csv"
